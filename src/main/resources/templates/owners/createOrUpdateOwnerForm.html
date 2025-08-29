@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Pet Clinic - New Owner</title>
+</head>
+<body>
+    <h2>New Owner</h2>
+    <form th:object="${owner}" method="post">
+        <div>
+            <label>First Name:</label>
+            <input type="text" th:field="*{firstName}" required/>
+        </div>
+        <div>
+            <label>Last Name:</label>
+            <input type="text" th:field="*{lastName}" required/>
+        </div>
+        <div>
+            <label>Address:</label>
+            <input type="text" th:field="*{address}" required/>
+        </div>
+        <div>
+            <label>City:</label>
+            <input type="text" th:field="*{city}" required/>
+        </div>
+        <div>
+            <label>Telephone:</label>
+            <input type="text" th:field="*{telephone}" required/>
+        </div>
+        <button type="submit">Add Owner</button>
+    </form>
+</body>
+</html>

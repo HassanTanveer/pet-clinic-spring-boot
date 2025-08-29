@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Pet Clinic - Owners</title>
+</head>
+<body>
+    <h1>Owners</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Address</th>
+                <th>City</th>
+                <th>Telephone</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr th:each="owner : ${owners}">
+                <td th:text="${owner.firstName + ' ' + owner.lastName}">John Doe</td>
+                <td th:text="${owner.address}">123 Main St</td>
+                <td th:text="${owner.city}">City</td>
+                <td th:text="${owner.telephone}">123-456-7890</td>
+            </tr>
+        </tbody>
+    </table>
+    <a href="/owners/new">Add Owner</a>
+</body>
+</html>

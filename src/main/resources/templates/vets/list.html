@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Pet Clinic - Veterinarians</title>
+</head>
+<body>
+    <h1>Veterinarians</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Specialties</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr th:each="vet : ${vets}">
+                <td th:text="${vet.firstName + ' ' + vet.lastName}">John Doe</td>
+                <td>
+                    <span th:each="specialty : ${vet.specialties}" 
+                          th:text="${specialty.name + ' '}">specialty</span>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
